@@ -1,0 +1,6 @@
+id_cliente,nome,cidade,segmento,status
+10,Ana Silva,Taubaté,RETORNO,ATIVO
+11,Bruno Costa,Tremembé,ATACADO,ATIVO
+12,Marcos Dias,Pindamonhangaba,ATACADO,INATIVO
+13,Carla Souza,Taubaté,RETORNO,ATIVO
+14,Ricardo Lima,São José dos Campos,ATACADO,ATIVO
